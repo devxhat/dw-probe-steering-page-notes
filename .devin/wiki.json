@@ -1,0 +1,28 @@
+{
+  "pages": [
+    {
+      "title": "Overview",
+      "purpose": "High-level architecture of AtlasDB distributed database engine"
+    },
+    {
+      "title": "Consensus Protocol",
+      "purpose": "TitaniumRaft consensus implementation details",
+      "parent": "Overview",
+      "page_notes": [
+        {
+          "content": "Explain the leader election algorithm step-by-step, including randomized election timeouts and vote counting. Compare the TitaniumRaft approach with classical Paxos consensus. Discuss split-brain scenarios and how TitaniumRaft prevents them. Include a sequence diagram showing the leader election process from follower timeout through vote request to leader establishment."
+        }
+      ]
+    },
+    {
+      "title": "Network Layer",
+      "purpose": "MercuryProtocol wire format and RPC system",
+      "parent": "Overview"
+    },
+    {
+      "title": "Deployment Guide",
+      "purpose": "How to deploy and operate a 3-node AtlasDB cluster",
+      "parent": "Overview"
+    }
+  ]
+}
